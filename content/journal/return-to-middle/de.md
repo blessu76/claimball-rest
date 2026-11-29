@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Schläger, Positionierung, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Nach einem Rückschlag kann der Schläger am Rand stehen bleiben. Bewege ihn zwischen zwei Schlägen ein Stück zur Mitte, damit du in beide Richtungen Platz hast.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pemukul, posisi, jurnal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Setelah pukulan balik, pemukul bisa tertinggal di dekat tepi papan. Geser sedikit ke tengah di antara pukulan agar kamu bisa bergerak ke kedua arah.
 

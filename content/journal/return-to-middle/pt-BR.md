@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raquete, posicionamento, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Uma rebatida pode deixar a raquete perto da borda. Entre uma bola e outra, leve a raquete um pouco para o meio para poder ir para os dois lados.
 

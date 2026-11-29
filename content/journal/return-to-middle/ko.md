@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 패들, 위치 잡기, 저널
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 판 가장자리에서 받아치면 패들이 한쪽에 남아요. 다음 공이 오기 전에 패들을 가운데 쪽으로 조금 옮겨 두면 양쪽으로 갈 수 있어요.
 

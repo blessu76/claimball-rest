@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, パドル, ポジショニング, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 打ち返したあと、パドルが端に残ることがあります。次のボールまでに少し中央寄りに戻すと、どちらにも動けます。
 

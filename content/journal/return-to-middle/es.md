@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pala, posicionamiento, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Una devolución puede dejar la pala cerca de un borde. Muévela un poco hacia el centro entre golpes para tener margen de ir hacia cualquiera de los lados.
 

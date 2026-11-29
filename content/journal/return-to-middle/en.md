@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, paddle, positioning, journal
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 A return can leave your paddle near one edge of the board. Between shots, move it partway back toward the middle so you have room to go either way.
 

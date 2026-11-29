@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 球拍, 站位, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 回擊後，球拍有時會留在棋盤邊緣。下一球來之前，把球拍往中間移一點，兩邊都還有移動空間。
 

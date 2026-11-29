@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, vợt, chọn vị trí, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Sau một cú đỡ trả, vợt có thể ở gần mép bàn. Giữa hai cú đánh, đưa vợt về gần giữa bàn một chút để có chỗ di chuyển sang hai hướng.
 

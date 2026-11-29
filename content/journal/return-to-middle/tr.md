@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raket, konumlanma, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-29T13:00+09:00
 ---
 Bir karşı vuruştan sonra raket kenara yakın kalabilir. Vuruş arasında raketi biraz ortaya çekerseniz iki yöne de hareket edebilirsiniz.
 
