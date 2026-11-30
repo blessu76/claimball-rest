@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, lưới ô vở, ngắm điểm, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 Trên lưới ô vuông của trang vở, cú nảy chiếm một ô. Chọn một ô trước lượt bóng để dùng làm mốc khi bóng chạm bàn.
 

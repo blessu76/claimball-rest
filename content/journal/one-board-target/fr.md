@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, grille du cahier, visée, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 Sur la grille du cahier, un rebond permet de prendre une case. Choisissez une case avant l’échange pour avoir un repère quand la balle retombe.
 

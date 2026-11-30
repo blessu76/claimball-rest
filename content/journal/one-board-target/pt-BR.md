@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, grade do caderno, mira, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 Na grade do caderno, o quique conquista uma casa. Escolha uma casa antes da troca e use-a como referência quando a bola cair.
 

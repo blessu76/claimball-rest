@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, cuadrícula del cuaderno, puntería, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 En la cuadrícula del cuaderno, la pelota reclama la casilla donde bota. Antes del intercambio, escoge una casilla como referencia y úsala cuando caiga la pelota.
 

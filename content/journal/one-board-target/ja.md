@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ノートの方眼, 狙い, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 ノートの方眼では、ボールが弾んだマスを獲得します。打ち返す前に目印のマスを一つ決め、ボールが落ちたときの基準にしましょう。
 

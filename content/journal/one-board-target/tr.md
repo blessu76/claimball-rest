@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, defter ızgarası, nişan alma, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 Defter ızgarasında topun sektiği kare kazanılır. Ralli öncesinde kendinize bir kare seçin ve top indiğinde onu referans alın.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, kariertes Spielfeld, Zielen, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 Auf dem karierten Feld zählt das Feld, auf dem der Ball aufspringt. Such dir vor dem Ballwechsel ein Feld aus und nutze es beim Aufspringen als Bezugspunkt.
 

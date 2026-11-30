@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 筆記本方格, 瞄準, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 在筆記本方格上，球彈到哪格，那格就會被占領。擊球前先選一格，等球落下時拿它來參照。
 

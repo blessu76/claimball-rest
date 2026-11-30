@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, notebook grid, aiming, journal
 copy_review: iris 2026-11-27
+published: 2026-11-30T17:30+09:00
 ---
 On the notebook grid, a bounce claims a tile. Pick one tile before the exchange and use it as a reference when the ball lands.
 
