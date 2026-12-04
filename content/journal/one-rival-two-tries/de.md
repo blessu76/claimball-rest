@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, KI-Rivalen, Ligen, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 Du kannst gegen jeden freigeschalteten KI-Gegner antreten. Spiel noch einmal gegen denselben Gegner, wenn du unter vertrauten Bedingungen etwas üben möchtest.
 

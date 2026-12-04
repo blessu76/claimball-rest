@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, AI rivals, leagues, journal
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 You can choose which unlocked AI rival to face. Play the same rival again when you want to practice one thing under familiar conditions.
 

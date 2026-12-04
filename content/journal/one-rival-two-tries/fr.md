@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, rivaux IA, ligues, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 Vous pouvez choisir un adversaire IA déjà débloqué. Jouez de nouveau contre le même pour travailler un geste dans des conditions familières.
 

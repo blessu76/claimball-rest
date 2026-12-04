@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, yapay zekâ rakipler, ligler, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 Kilidini açtığınız yapay zekâ rakiplerinden birini seçebilirsiniz. Tanıdık koşullarda tek bir beceriyi çalışmak istediğinizde aynı rakiple tekrar oynayın.
 

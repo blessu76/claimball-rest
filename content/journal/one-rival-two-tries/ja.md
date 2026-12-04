@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, AIライバル, リーグ, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 リーグでは解放したAIの中から対戦相手を選べます。動きを一つ練習したいときは、慣れた相手ともう一度対戦してみましょう。
 

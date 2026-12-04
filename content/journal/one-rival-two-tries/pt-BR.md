@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, rivais de IA, ligas, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 Você pode escolher qual rival de IA já liberado enfrentar. Jogue de novo contra o mesmo rival quando quiser praticar uma coisa em condições conhecidas.
 

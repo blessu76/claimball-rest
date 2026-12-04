@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, rivales de IA, ligas, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 Puedes elegir a qué rival de IA desbloqueado enfrentarte. Vuelve a jugar contra el mismo si quieres practicar un detalle en condiciones conocidas.
 

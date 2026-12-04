@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, AI 對手, 聯賽, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-04T14:50+09:00
 ---
 你可以從已解鎖的 AI 對手中挑一個交手。想練一項動作時，找同一個對手再打一場，熟悉的情況下更好留意。
 
