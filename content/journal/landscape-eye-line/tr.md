@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, yatay mod, ekran yönü, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 Telefon yatayken tahta ekranın kısa kenarına göre yerleşir ve paneller yanda kalır. Sakin bir anda bu panellerin yerini öğrenin.
 

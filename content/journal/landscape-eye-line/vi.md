@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, chế độ ngang, hướng màn hình, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 Khi xoay điện thoại ngang, chiều cao bàn chơi dựa theo cạnh ngắn của màn hình và các bảng nằm hai bên. Dành một lúc rảnh để làm quen vị trí các bảng.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, paysage, orientation de l'écran, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 En mode paysage, le plateau prend la hauteur du petit côté de l’écran et les panneaux sont à côté. Profitez d’un moment calme pour repérer leur emplacement.
 

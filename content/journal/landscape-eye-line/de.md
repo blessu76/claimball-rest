@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Querformat, Bildschirmausrichtung, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 Im Querformat richtet sich die Höhe des Spielfelds nach der kurzen Bildschirmseite. Die Anzeigen stehen daneben. Nutze einen ruhigen Moment, um dir ihre Position zu merken.
 

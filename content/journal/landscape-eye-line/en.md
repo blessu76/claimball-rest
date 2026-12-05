@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, landscape, screen orientation, journal
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 In landscape on a phone, the board takes its height from the short side of the screen and has panels alongside it. A quick glance during a quiet moment can help you learn where those panels sit.
 

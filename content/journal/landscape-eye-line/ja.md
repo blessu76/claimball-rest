@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 横向き, 画面の向き, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 スマートフォンを横にすると、画面の短辺に合わせて盤面が表示され、横にパネルが並びます。プレイに余裕があるときに、パネルの場所を覚えましょう。
 

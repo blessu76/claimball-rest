@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 橫向, 螢幕方向, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 手機橫放時，棋盤的高度取自螢幕短邊，面板排在旁邊。找個空檔瞄一眼，先熟悉面板的位置。
 

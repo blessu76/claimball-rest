@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, paisagem, orientação da tela, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-05T17:54+09:00
 ---
 Com o celular na horizontal, a altura do tabuleiro acompanha o lado curto da tela e os painéis ficam ao lado. Aproveite um momento de calma para descobrir onde ficam.
 
