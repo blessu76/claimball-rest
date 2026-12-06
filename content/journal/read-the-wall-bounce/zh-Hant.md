@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 冰球衝刺, 撞牆反彈, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 在冰球衝刺中，球可能先撞牆反彈再來到你面前。球靠近得比較慢時，試著先看它在牆邊轉向，再找出能接到的位置。
 

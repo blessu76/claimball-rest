@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, pantulan dinding, jurnal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 Di Puck Rush, bola bisa memantul ke dinding sebelum mencapai tempatmu. Saat datang perlahan, amati belokannya dan cari posisi di sisimu untuk menyambutnya.
 

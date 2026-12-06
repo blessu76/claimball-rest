@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, bật tường, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 Trong Puck Rush, bóng có thể bật vào tường trước khi tới chỗ bạn. Khi bóng tới chậm, hãy nhìn lúc nó đổi hướng để tìm vị trí đón trên phần sân mình.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, Wandabpraller, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 In Puck Rush kann der Ball erst von einer Wand abprallen, bevor er bei dir ankommt. Wenn er langsam näher kommt, beobachte den Richtungswechsel und such auf deiner Seite eine Stelle zum Abfangen.
 

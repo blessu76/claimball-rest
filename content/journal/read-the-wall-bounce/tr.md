@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, duvar sekmesi, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 Puck Rush'ta top size gelmeden önce duvardan sekebilir. Top yavaş yaklaşıyorsa duvardaki dönüşü izleyin ve kendi tarafınızda topu karşılayacağınız yeri bulun.
 

@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 퍽 러시, 벽 튕김, 저널
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 퍽 러시에서는 공이 벽에 튕긴 뒤 내 쪽으로 올 수 있어요. 천천히 다가오는 공이라면 벽에 닿는 순간을 보고 내 쪽에서 만날 자리를 찾아봐요.
 

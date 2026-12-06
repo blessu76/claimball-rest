@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, Puck Rush, wall bounce, journal
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 In Puck Rush, the ball can rebound off a wall before it reaches you. On a slower approach, try watching the turn at the wall so you can meet the path on your side.
 

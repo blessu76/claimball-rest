@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, パックラッシュ, 壁の跳ね返り, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 パックラッシュでは、ボールが壁で跳ね返ってからこちらに来ることがあります。ゆっくり近づくときは反射を見て、自分の側で受けられる位置を探しましょう。
 

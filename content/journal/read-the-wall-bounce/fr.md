@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, rebond sur le mur, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 Dans Puck Rush, la balle peut rebondir contre un mur avant de vous atteindre. Si elle arrive lentement, observez son changement de direction pour trouver où l’intercepter de votre côté.
 

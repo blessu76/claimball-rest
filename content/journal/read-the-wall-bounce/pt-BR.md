@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, rebote na parede, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-06T15:37+09:00
 ---
 No Puck Rush, a bola pode bater na parede antes de chegar até você. Quando vier devagar, acompanhe a mudança de direção para escolher onde interceptá-la no seu lado.
 
