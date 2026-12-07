@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, paddle, controls, journal
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 A ball that comes close to your paddle can call for a small adjustment. Try a short move so you can see how much input you actually need.
 

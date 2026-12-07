@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 球拍, 操作, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 球靠近球拍時，有時只需微調。試著小幅移動，看看打到球到底要移多遠。
 

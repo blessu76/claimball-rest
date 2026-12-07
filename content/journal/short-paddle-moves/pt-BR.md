@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raquete, controles, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Uma bola que chega perto da raquete pode pedir só um pequeno ajuste. Experimente um movimento curto para perceber quanto precisa mover.
 

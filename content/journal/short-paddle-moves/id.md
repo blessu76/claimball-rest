@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pemukul, kontrol, jurnal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Bola yang datang dekat pemukul bisa cukup ditangani dengan sedikit penyesuaian. Coba gerakan pendek untuk tahu seberapa jauh kamu perlu menggeser.
 

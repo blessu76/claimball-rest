@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, パドル, 操作, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 パドルの近くに来たボールは、少しの調整で届くことがあります。小さく動かして、実際にどれだけの操作が必要か確かめましょう。
 

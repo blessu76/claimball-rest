@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raket, kontroller, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Top rakete yaklaştığında küçük bir düzeltme yeterli olabilir. Ne kadar hareket gerektiğini görmek için raketi kısa bir mesafe kaydırın.
 

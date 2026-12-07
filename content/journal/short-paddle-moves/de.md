@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Schläger, Steuerung, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Wenn der Ball nah am Schläger ankommt, genügt manchmal eine kleine Korrektur. Probiere eine kurze Bewegung aus und schau, wie viel du tatsächlich verschieben musst.
 

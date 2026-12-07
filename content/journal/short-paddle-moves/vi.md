@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, vợt, điều khiển, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Bóng đến sát vợt có thể chỉ cần một điều chỉnh nhỏ. Thử di chuyển ngắn để biết thực sự cần chỉnh bao nhiêu.
 

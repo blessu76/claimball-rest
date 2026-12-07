@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pala, controles, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Si la pelota llega cerca de la pala, quizá solo necesites un pequeño ajuste. Prueba un movimiento corto para ver cuánto desplazamiento hace falta.
 

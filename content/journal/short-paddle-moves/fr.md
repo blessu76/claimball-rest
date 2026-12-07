@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raquette, commandes, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-07T16:27+09:00
 ---
 Quand la balle vient près de la raquette, un petit ajustement peut suffire. Essayez un mouvement court pour voir de combien vous avez besoin de bouger.
 

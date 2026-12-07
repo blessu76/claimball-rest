@@ -25,6 +25,7 @@ Claimball is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/).
 
 ## Journal posts (English)
 
+- [Use short paddle moves when the ball is close](https://claimball.ipe.rest/journal/short-paddle-moves/) — 2026-12-07 — Practice making the last correction without a wide swipe.
 - [Read one wall bounce at a time](https://claimball.ipe.rest/journal/read-the-wall-bounce/) — 2026-12-06 — Watch how the ball changes direction before moving your paddle.
 - [Find a comfortable eye line in landscape](https://claimball.ipe.rest/journal/landscape-eye-line/) — 2026-12-05 — Check how far your eyes travel between the board and the side panels.
 - [Play the same league rival twice with a purpose](https://claimball.ipe.rest/journal/one-rival-two-tries/) — 2026-12-04 — Pick one rally habit to work on when you replay a rival.
