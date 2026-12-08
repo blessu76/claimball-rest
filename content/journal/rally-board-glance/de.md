@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, kariertes Spielfeld, Felder, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Die Farben im Raster zeigen, wem jedes eroberte Feld gehört. Such zwischen zwei Ballwechseln eine kleine Gruppe von Feldern, die ihre Farbe gewechselt hat.
 

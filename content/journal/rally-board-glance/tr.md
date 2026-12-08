@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, defter ızgarası, kareler, günlük
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Izgaradaki renkler, alınmış her karenin hangi tarafa ait olduğunu gösterir. Vuruşlar arasında zamanınız varsa rengi değişmiş küçük bir kare grubuna bakın.
 

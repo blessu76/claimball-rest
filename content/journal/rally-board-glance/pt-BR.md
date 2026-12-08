@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, grade do caderno, casas, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 As cores da grade mostram de quem é cada casa conquistada. Quando houver tempo entre as trocas, procure um pequeno grupo de casas que mudou de cor.
 

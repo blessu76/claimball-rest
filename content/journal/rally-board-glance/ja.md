@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ノートの方眼, マス, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 ノートの方眼の色で、獲得済みのマスがどちらのものか分かります。ラリーの合間に余裕があれば、色の変わった小さなまとまりを探しましょう。
 

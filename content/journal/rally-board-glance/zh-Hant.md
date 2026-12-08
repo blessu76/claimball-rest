@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 筆記本方格, 格子, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 筆記本方格的顏色代表已佔領的格子屬於哪一方。兩球之間有空時，找找哪一小塊格子換了顏色。
 

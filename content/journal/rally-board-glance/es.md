@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, cuadrícula del cuaderno, casillas, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Los colores de la cuadrícula indican a qué lado pertenece cada casilla conquistada. Entre intercambios, busca un pequeño grupo que haya cambiado de color.
 

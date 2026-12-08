@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, petak buku catatan, warna petak, jurnal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Warna petak menunjukkan siapa yang menguasai petak tersebut. Saat sempat di antara reli, cari sekelompok kecil petak yang telah berubah warna.
 

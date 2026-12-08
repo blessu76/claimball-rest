@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, grille du cahier, cases, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Les couleurs de la grille indiquent à quel camp appartient chaque case conquise. Entre deux échanges, cherchez un petit groupe de cases qui a changé de couleur.
 

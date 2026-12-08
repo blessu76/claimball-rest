@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, notebook grid, tiles, journal
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 The colors on the notebook grid show which side owns each claimed tile. When you have a moment between exchanges, look for a small cluster that has changed color.
 

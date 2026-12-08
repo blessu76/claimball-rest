@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, lưới ô vở, ô, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-08T13:46+09:00
 ---
 Màu trên lưới cho thấy ô đã chiếm thuộc về bên nào. Khi có chút thời gian giữa hai lượt bóng, hãy tìm một cụm nhỏ vừa đổi màu.
 
