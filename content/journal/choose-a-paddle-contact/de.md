@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Schläger, Smash, Journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 In Claimball bringt ein Schmetterball mit der Schlägermitte drei Felder. Um ein Gefühl dafür zu bekommen, achte bei einem gerade ankommenden Ball auf den Kontaktpunkt.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pemukul, smash, jurnal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 Di Claimball, smes dengan bagian tengah pemukul merebut tiga petak. Untuk membiasakan diri dengan posisi itu, perhatikan titik sentuh saat bola datang lurus ke arahmu.
 

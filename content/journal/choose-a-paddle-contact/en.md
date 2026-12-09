@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, paddle, smash, journal
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 In Claimball, a smash hit with the center of the paddle claims three tiles. To get a feel for that position, pay attention to the point of contact when the ball comes straight toward you.
 

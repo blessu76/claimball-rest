@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ไม้ตี, สแมช, บันทึก
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 ใน Claimball การตบด้วยกลางไม้จะครองได้สามช่อง หากอยากคุ้นกับตำแหน่งนี้ ให้ดูจุดสัมผัสเมื่อลูกพุ่งตรงมาหาคุณ
 

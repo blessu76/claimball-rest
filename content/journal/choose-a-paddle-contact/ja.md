@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, パドル, スマッシュ, ジャーナル
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 Claimballでは、パドルの中央で打つスマッシュで三マスを取れます。まっすぐ来るボールで、パドルのどこに当たるか見て中央の感覚をつかみましょう。
 

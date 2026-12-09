@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pala, smash, diario
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 En Claimball, un remate con el centro de la pala conquista tres casillas. Para familiarizarte con esa posición, mira dónde se produce el contacto cuando la pelota viene de frente.
 

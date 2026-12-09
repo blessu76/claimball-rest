@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raquete, smash, diário
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 No Claimball, uma cortada com o centro da raquete conquista três casas. Para sentir essa posição, observe o ponto de contato quando a bola vem direto na sua direção.
 

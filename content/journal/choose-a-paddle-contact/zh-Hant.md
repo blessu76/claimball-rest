@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 球拍, 扣殺, 日誌
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 在 Claimball，用球拍中央打出的扣殺可以拿下三格。球正面飛來時，留意接觸的部位，熟悉球拍中央的位置。
 

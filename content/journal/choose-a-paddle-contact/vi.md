@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, vợt, cú đập, nhật ký
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 Trong Claimball, cú đập bằng giữa vợt chiếm ba ô. Để quen với vị trí đó, hãy chú ý điểm tiếp xúc khi bóng bay thẳng về phía bạn.
 

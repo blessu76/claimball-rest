@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, raquette, smash, journal
 translation_of: en
 copy_review: iris 2026-11-27
+published: 2026-12-09T15:35+09:00
 ---
 Dans Claimball, un smash frappé au centre de la raquette permet de prendre trois cases. Pour sentir cette position, repérez le point de contact quand la balle vient droit sur vous.
 
