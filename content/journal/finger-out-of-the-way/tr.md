@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, kontroller, dokunma, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Bu sürüm parmağınla oyunun birbirine yer açmasını sağlıyor. Sopa ve raket artık onları hareket ettiren eli kapatmıyor.
 

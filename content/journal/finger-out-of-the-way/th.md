@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, การควบคุม, สัมผัส, บันทึก
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 บิลด์นี้ทำให้นิ้วของคุณกับเกมหลบทางกัน ไม้พายและไม้ตีไม่บังมือที่ขยับมันอีกต่อไป
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, điều khiển, cảm ứng, nhật ký
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Bản này khiến ngón tay bạn và trò chơi nhường chỗ cho nhau. Cây vợt không còn che bàn tay di chuyển nó nữa.
 

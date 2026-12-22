@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 퍽 러시, 조작, 터치, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-22T18:52+09:00
 ---
 이번 빌드는 손가락과 게임이 서로 자리를 비켜 주도록 바뀌었어요. 말렛과 패들이 이제 움직이는 손을 가리지 않아요.
 

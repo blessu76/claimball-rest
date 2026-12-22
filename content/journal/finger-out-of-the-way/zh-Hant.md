@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, 操作, 觸控, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 這次的版本讓手指和遊戲彼此讓開位置。球槌和球拍不再遮住移動它們的那隻手。
 

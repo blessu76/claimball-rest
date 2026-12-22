@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, Steuerung, Touch, Journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Dieser Build lässt deinen Finger und das Spiel einander Platz machen. Der Schläger im Puck Rush und der Schläger im Hauptspiel verdecken nicht mehr die Hand, die sie bewegt.
 

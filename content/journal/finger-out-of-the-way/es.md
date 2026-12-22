@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, controles, táctil, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Esta versión hace que tu dedo y el juego se cedan el sitio. La maza y la pala ya no tapan la mano que las mueve.
 

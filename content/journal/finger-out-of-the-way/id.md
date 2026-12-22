@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, kontrol, sentuh, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Versi ini membuat jarimu dan gim saling memberi ruang. Pemukul dan bet kini tidak menutupi tangan yang menggerakkannya.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, パックラッシュ, 操作, タッチ, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 このビルドでは、指とゲームがお互いに場所をゆずるようになりました。マレットとパドルが、動かす手を隠さなくなりました。
 

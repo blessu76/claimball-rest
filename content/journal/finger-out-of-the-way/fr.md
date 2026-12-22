@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, commandes, tactile, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Cette version fait que votre doigt et le jeu se laissent la place. La masse et la raquette ne cachent plus la main qui les déplace.
 

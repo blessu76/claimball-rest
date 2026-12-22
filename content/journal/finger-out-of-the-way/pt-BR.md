@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Puck Rush, controles, toque, diário
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-22T18:52+09:00
 ---
 Esta versão faz seu dedo e o jogo dividirem o espaço. O bastão e a raquete agora não escondem a mão que os move.
 

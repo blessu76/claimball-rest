@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, Puck Rush, controls, touch, journal
 copy_review: iris 2026-12-22
+published: 2026-12-22T18:52+09:00
 ---
 This build changes the way your finger and the game get along. The mallet and the paddle now stay clear of the hand that moves them.
 
