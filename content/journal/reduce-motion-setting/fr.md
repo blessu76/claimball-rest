@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Réduire les animations, réglages, accessibilité, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 Certains joueurs veulent un écran immobile. Un nouveau réglage Réduire les animations rend Claimball plus calme sans changer la façon de jouer.
 

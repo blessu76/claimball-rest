@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 動きを減らす, 設定, アクセシビリティ, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 画面が動かないでほしいという声に応えます。新しい「動きを減らす」設定は、遊び方はそのままに画面を落ち着かせます。
 

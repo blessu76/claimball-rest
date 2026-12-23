@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 減少動態, 設定, 輔助使用, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 有些玩家希望畫面保持不動。新的「減少動態」設定讓 Claimball 更平靜，玩法完全不變。
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Kurangi gerakan, setelan, aksesibilitas, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 Sebagian pemain ingin layar diam. Setelan Kurangi gerakan yang baru membuat Claimball lebih tenang tanpa mengubah cara bermain.
 

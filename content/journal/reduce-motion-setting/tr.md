@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Hareketi azalt, ayarlar, erişilebilirlik, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 Bazı oyuncular ekranın durmasını ister. Yeni Hareketi azalt ayarı, oynanışı değiştirmeden Claimball'u daha sakin yapar.
 

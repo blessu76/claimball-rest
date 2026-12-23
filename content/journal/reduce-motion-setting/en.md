@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, Reduce motion, settings, accessibility, journal
 copy_review: iris 2026-12-22
+published: 2026-12-23T17:42+09:00
 ---
 Some players want the screen to sit still. A new Reduce motion setting makes Claimball calmer without changing how it plays.
 

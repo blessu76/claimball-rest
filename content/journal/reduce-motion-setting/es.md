@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Reducir movimiento, ajustes, accesibilidad, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-23T17:42+09:00
 ---
 Algunos jugadores quieren que la pantalla se quede quieta. Un nuevo ajuste Reducir movimiento hace Claimball más tranquilo sin cambiar cómo se juega.
 

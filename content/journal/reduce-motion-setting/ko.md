@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 움직임 줄이기, 설정, 접근성, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-23T17:42+09:00
 ---
 화면이 가만히 있기를 바라는 분들을 위해 준비했어요. 새로 생긴 움직임 줄이기 설정은 게임 진행 방식은 그대로 두고 화면을 차분하게 만들어요.
 
