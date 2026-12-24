@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 成就, 進度, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball 有八個可在遊玩中解鎖的成就。從首勝到長回合，標記值得留意的時刻。
 

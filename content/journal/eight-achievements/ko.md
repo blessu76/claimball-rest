@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 업적, 진행, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-24T12:16+09:00
 ---
 클레임볼에는 플레이하면서 열 수 있는 업적이 여덟 개 있어요. 첫 승리부터 긴 랠리까지, 눈여겨볼 순간을 표시해 줘요.
 

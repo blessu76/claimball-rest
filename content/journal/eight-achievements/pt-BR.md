@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, conquistas, progresso, diário
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 O Claimball tem oito conquistas para abrir enquanto você joga. Elas marcam os momentos que valem a pena notar, da sua primeira vitória a um rali longo.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, logros, progreso, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball tiene ocho logros que abrir mientras juegas. Marcan los momentos que merece la pena notar, desde tu primera victoria hasta un peloteo largo.
 

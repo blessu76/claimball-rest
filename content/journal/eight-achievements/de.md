@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Erfolge, Fortschritt, Journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball hat acht Erfolge, die du beim Spielen freischalten kannst. Sie markieren die Momente, die es zu bemerken gilt, vom ersten Sieg bis zu einem langen Ballwechsel.
 

@@ -25,6 +25,7 @@ Claimball is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/).
 
 ## Journal posts (English)
 
+- [Eight achievements to open](https://claimball.ipe.rest/journal/eight-achievements/) — 2026-12-24 — Claimball has eight achievements, and the menu shows how many you have opened.
 - [A Reduce motion setting for calmer play](https://claimball.ipe.rest/journal/reduce-motion-setting/) — 2026-12-23 — Reduce motion shortens the intro and turns off screen shake, and it also follows your device's Reduce Motion.
 - [Your finger stays out of the way](https://claimball.ipe.rest/journal/finger-out-of-the-way/) — 2026-12-22 — In Puck Rush the mallet now sits just above your finger, and the main match takes a drag from a wider area.
 - [Notice where the ball touches your paddle](https://claimball.ipe.rest/journal/choose-a-paddle-contact/) — 2026-12-09 — Compare a comfortable center hit with a return you have to reach for.

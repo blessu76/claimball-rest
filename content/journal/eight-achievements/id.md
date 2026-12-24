@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pencapaian, kemajuan, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball punya delapan pencapaian untuk dibuka saat kamu bermain. Semuanya menandai momen yang layak diperhatikan, dari kemenangan pertamamu hingga reli panjang.
 

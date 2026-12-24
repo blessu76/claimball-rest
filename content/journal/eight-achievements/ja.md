@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 実績, 進み具合, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimballには遊びながら解放できる実績が八つあります。初勝利から長いラリーまで、見逃したくない瞬間に印を付けます。
 

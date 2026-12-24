@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, başarımlar, ilerleme, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball'da oynarken açılacak sekiz başarım var. İlk galibiyetten uzun bir ralliye kadar dikkate değer anları işaretler.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, thành tích, tiến độ, nhật ký
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball có tám thành tích để mở trong khi chơi. Chúng đánh dấu những khoảnh khắc đáng chú ý, từ thắng lần đầu đến một pha bóng dài.
 

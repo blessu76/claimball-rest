@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, succès, progression, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-24T12:16+09:00
 ---
 Claimball compte huit succès à débloquer en jouant. Ils marquent les moments qui valent le coup d'œil, de votre première victoire à un long échange.
 

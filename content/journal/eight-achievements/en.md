@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, achievements, progress, journal
 copy_review: iris 2026-12-22
+published: 2026-12-24T12:16+09:00
 ---
 Claimball has eight achievements to open as you play. They mark the moments worth noticing, from your very first win to a long rally.
 
