@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ayarlar, duraklatma, günlük
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 Duraklatma ekranı bir maçın beklediği yerdir. İki build burayı, devam eden maçı kaybetmeden bir şey değiştirmek için daha iyi bir yer yapıyor.
 

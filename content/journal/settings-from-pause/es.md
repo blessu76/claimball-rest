@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ajustes, pausa, diario
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 La pausa es donde una partida espera. Dos versiones la convierten en un lugar mejor para cambiar cosas sin perder el sitio.
 

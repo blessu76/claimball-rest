@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, cài đặt, tạm dừng, nhật ký
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 Màn hình tạm dừng là nơi một trận đấu chờ. Hai bản dựng đưa nơi này thành chỗ tốt hơn để đổi thứ gì đó mà không mất chỗ đang chơi.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, réglages, pause, journal
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 La pause est l'endroit où une partie attend. Deux versions en font un meilleur endroit pour changer les choses sans perdre sa place.
 

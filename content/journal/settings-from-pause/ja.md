@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 設定, 一時停止, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 一時停止画面は試合が少し待つ場所です。2つのビルドが、その場所を、進行中の試合を失わずに何かを変えるのに良い場所にします。
 

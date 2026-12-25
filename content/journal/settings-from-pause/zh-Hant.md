@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 設定, 暫停, 日誌
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 暫停畫面是賽事稍作等待的地方。兩個組建讓這裡變成一個更好的地方，讓你不用失去進行中的賽事就能更改東西。
 

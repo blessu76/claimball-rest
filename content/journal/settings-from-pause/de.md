@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Einstellungen, Pause, Journal
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 Die Pause ist der Ort, an dem ein Spiel wartet. Zwei Builds machen daraus einen besseren Ort, um etwas zu ändern, ohne die Stelle zu verlieren.
 

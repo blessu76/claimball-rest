@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pengaturan, jeda, jurnal
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 Layar jeda adalah tempat pertandingan menunggu. Dua build menjadikannya tempat yang lebih baik untuk mengubah sesuatu tanpa kehilangan tempatmu.
 

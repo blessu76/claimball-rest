@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 설정, 일시정지, 저널
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 일시정지 화면은 경기가 잠깐 멈춰 서는 자리예요. 두 빌드가 이 자리를, 하던 경기를 놓치지 않고 뭔가를 바꾸기 좋은 곳으로 만들어 줘요.
 

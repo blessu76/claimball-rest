@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, settings, pause, journal
 copy_review: iris 2026-12-20
+published: 2026-12-25T14:21+09:00
 ---
 The pause screen is where a match waits. Two builds make it a better place to change things without losing your place.
 
