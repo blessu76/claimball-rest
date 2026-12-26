@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 릴리즈 노트, 업데이트, 저널
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 빌드마다 무엇이 바뀌었는지 이제 게임 안에서 바로 읽을 수 있어요. 메뉴에 작은 단추가 하나 생겼고, 노트는 앱 안에 담겨 있어요.
 

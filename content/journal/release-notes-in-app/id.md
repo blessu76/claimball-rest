@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, catatan rilis, pembaruan, jurnal
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 Apa yang berubah di tiap build kini mudah dibaca dari dalam gim. Menu punya tombol kecil untuknya, dan catatannya tersimpan di dalam aplikasi.
 

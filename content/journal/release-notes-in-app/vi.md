@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ghi chú phát hành, cập nhật, nhật ký
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 Những gì thay đổi ở mỗi bản giờ dễ đọc ngay trong trò chơi. Menu có một nút nhỏ cho việc này, và ghi chú nằm trong chính ứng dụng.
 

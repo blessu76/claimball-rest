@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, sürüm notları, güncellemeler, günlük
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 Her yapıda neyin değiştiği artık oyunun içinden kolayca okunuyor. Menüde bunun için küçük bir düğme var ve notlar uygulamanın kendisinde duruyor.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, notas da versão, novidades, diário
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 O que mudou em cada build agora se lê fácil de dentro do jogo. O menu tem um botão pequeno para isso, e as notas ficam no próprio app.
 

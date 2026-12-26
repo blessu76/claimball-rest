@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Versionshinweise, Updates, Journal
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 Was sich in jedem Build geändert hat, liest sich jetzt leicht direkt im Spiel. Das Menü hat dafür eine kleine Schaltfläche, und die Hinweise liegen in der App selbst.
 

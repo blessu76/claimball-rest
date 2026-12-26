@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 版本說明, 更新, 日誌
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 每個版本改了什麼，現在都能在遊戲裡直接讀到。選單多了一個小按鈕，說明就放在應用程式本身裡。
 

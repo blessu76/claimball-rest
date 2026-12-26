@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, release notes, updates, journal
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 What changed in each build is now easy to read from inside the game. The menu has a small button for it, and the notes live in the app itself.
 

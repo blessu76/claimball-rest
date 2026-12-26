@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, リリースノート, 更新, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 ビルドごとに何が変わったかを、ゲームの中からすぐ読めるようになりました。メニューに小さなボタンが付き、ノートはアプリ自体に収められています。
 

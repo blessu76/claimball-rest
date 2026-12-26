@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, notas de la versión, novedades, diario
 translation_of: en
 copy_review: iris 2026-12-20
+published: 2026-12-26T17:26+09:00
 ---
 Lo que cambió en cada compilación ahora se lee fácil desde dentro del juego. El menú tiene un botón pequeño para ello, y las notas viven en la propia app.
 
