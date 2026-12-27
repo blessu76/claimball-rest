@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 개인정보, 광고 없음, 추적 없음, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-27T12:16+09:00
 ---
 잠깐씩 즐기는 게임이라면 이것저것 요구할 필요가 없어요. 클레임볼은 가입할 것도, 뒤에서 지켜보는 것도 거의 없도록 만들었어요.
 

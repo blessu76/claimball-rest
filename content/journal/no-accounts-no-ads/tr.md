@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, gizlilik, reklamsız, izlemesiz, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Bir dakika bir dakika oynanan bir oyun çok şey istememeli. Claimball, kaydolunacak az şey ve omzunuzun üzerinden bakan hiçbir şey olmayacak şekilde yapıldı.
 

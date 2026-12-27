@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, privacy, no ads, no tracking, journal
 copy_review: iris 2026-12-22
+published: 2026-12-27T12:16+09:00
 ---
 A game you play for a minute at a time should not ask for much. Claimball is built so there is little to sign up for and nothing watching over your shoulder.
 

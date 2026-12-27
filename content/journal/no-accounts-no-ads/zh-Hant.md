@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 隱私, 無廣告, 無追蹤, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 一款一次玩幾分鐘的遊戲，不該要求太多。Claimball 的設計，讓你要註冊的東西很少，也沒有東西在背後盯著你。
 

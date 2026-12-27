@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, privasi, tanpa iklan, tanpa pelacakan, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Gim yang dinikmati sebentar-sebentar seharusnya tidak menuntut banyak. Claimball dibuat agar sedikit yang perlu didaftarkan dan tidak ada yang mengintai di balik bahumu.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Datenschutz, keine Werbung, kein Tracking, Journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Ein Spiel, das man Minute für Minute genießt, sollte nicht viel verlangen. Claimball ist so gebaut, dass es wenig anzulegen gibt und nichts über deine Schulter schaut.
 

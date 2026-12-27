@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, プライバシー, 広告なし, 追跡なし, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 少しずつ遊ぶゲームなら、あれこれ求める必要はありません。Claimballは、登録するものも、後ろから見張るものもほとんどないように作っています。
 

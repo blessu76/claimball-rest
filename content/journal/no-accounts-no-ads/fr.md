@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, confidentialité, sans publicité, sans suivi, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Un jeu que l'on savoure une minute à la fois ne devrait pas trop demander. Claimball est conçu pour qu'il y ait peu à créer et rien qui vous surveille par-dessus votre épaule.
 

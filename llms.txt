@@ -25,6 +25,7 @@ Claimball is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/).
 
 ## Journal posts (English)
 
+- [No accounts, no ads, no tracking](https://claimball.ipe.rest/journal/no-accounts-no-ads/) — 2026-12-27 — The Claimball app has no sign-in and collects no personal information, and it carries no ads, analytics or tracking SDKs.
 - [Release notes inside the app](https://claimball.ipe.rest/journal/release-notes-in-app/) — 2026-12-26 — A small Release notes button in the corner of the menu shows the notes for each build without opening the web, and marks the version you have.
 - [Open Settings from the pause screen](https://claimball.ipe.rest/journal/settings-from-pause/) — 2026-12-25 — From build 40 you can open Settings without leaving the pause screen, and from build 41 the Theme and Screen orientation rows show your current choice.
 - [Eight achievements to open](https://claimball.ipe.rest/journal/eight-achievements/) — 2026-12-24 — Claimball has eight achievements, and the menu shows how many you have opened.

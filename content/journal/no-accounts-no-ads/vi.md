@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, quyền riêng tư, không quảng cáo, không theo dõi, nhật ký
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Một trò chơi chơi vài phút một lần không nên đòi hỏi nhiều. Claimball được làm để có ít thứ phải đăng ký và không có gì nhìn qua vai bạn.
 

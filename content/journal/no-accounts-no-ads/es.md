@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, privacidad, sin anuncios, sin rastreo, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-27T12:16+09:00
 ---
 Un juego que se disfruta un minuto a la vez no debería pedir mucho. Claimball está hecho para que haya poco que registrar y nada vigilándote por encima del hombro.
 
