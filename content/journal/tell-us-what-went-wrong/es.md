@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, soporte, comentarios, contacto, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball lo hace un estudio pequeño, así que una nota de un jugador llega muy lejos. Si algo va mal o tienes una idea, nos gustaría oírla.
 

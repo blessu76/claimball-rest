@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 支援, 意見回饋, 聯絡, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball 由一個小工作室製作，所以玩家的一句話很有分量。如果出了問題，或你有個想法，我們都想聽。
 

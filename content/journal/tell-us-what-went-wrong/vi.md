@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, hỗ trợ, phản hồi, liên hệ, nhật ký
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball do một studio nhỏ làm ra, nên một lời từ người chơi đi được rất xa. Nếu có gì đó không ổn hoặc bạn có ý tưởng, chúng tôi muốn nghe.
 

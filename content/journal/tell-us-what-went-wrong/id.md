@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, dukungan, masukan, kontak, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball dibuat oleh studio kecil, jadi sepatah kata dari pemain sangat berarti. Jika ada yang salah atau kamu punya ide, kami ingin mendengarnya.
 

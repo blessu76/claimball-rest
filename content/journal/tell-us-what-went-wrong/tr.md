@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, destek, geri bildirim, iletişim, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball küçük bir stüdyo tarafından yapılıyor, bu yüzden bir oyuncudan gelen bir not çok işe yarıyor. Bir şeyler ters giderse ya da bir fikriniz olursa duymak isteriz.
 

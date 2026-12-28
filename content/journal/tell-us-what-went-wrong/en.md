@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, support, feedback, contact, journal
 copy_review: iris 2026-12-22
+published: 2026-12-28T13:51+09:00
 ---
 Claimball is made by a small studio, so a note from a player goes a long way. If something goes wrong or you have an idea, we would like to hear it.
 

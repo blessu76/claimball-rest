@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, サポート, フィードバック, 連絡, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimballは小さなスタジオが作っています。だからプレイヤーのひとことには大きな力があります。問題が起きたときやアイデアがあるときは、ぜひ聞かせてください。
 

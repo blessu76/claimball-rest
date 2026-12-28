@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 지원, 의견, 문의, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-28T13:51+09:00
 ---
 클레임볼은 작은 스튜디오가 만들어요. 그래서 플레이어 한 분의 한마디가 큰 힘이 돼요. 문제가 생겼거나 아이디어가 있다면 듣고 싶어요.
 

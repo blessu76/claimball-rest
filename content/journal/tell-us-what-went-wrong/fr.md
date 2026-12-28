@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, assistance, retour, contact, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-28T13:51+09:00
 ---
 Claimball est fait par un petit studio, donc un mot d'un joueur va loin. Si quelque chose va mal ou si vous avez une idée, nous voulons l'entendre.
 
