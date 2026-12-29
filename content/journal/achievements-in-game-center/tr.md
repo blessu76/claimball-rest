@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, başarımlar, Game Center, Google Play Games, günlük
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Uygulamada başarımlar, oynarken açtığınız şeylerdir. Platformun oyun hizmetini de kullanırsanız, diğer oyunlarınızın başarımlarını tuttuğu yere gidebilirler.
 

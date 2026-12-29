@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, achievements, Game Center, Google Play Games, journal
 copy_review: iris 2026-12-22
+published: 2026-12-29T12:56+09:00
 ---
 Inside the app, achievements are something you open as you play. If you also use the platform's game service, they can travel to where your other games keep theirs.
 

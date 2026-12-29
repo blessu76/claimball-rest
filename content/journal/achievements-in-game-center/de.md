@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Erfolge, Game Center, Google Play Games, Journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 In der App sind Erfolge etwas, das du beim Spielen freischaltest. Wenn du zusätzlich den Spieldienst der Plattform nutzt, können sie dorthin wandern, wo deine anderen Spiele ihre aufbewahren.
 

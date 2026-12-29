@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, succès, Game Center, Google Play Games, journal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Dans l'application, les succès se débloquent au fil du jeu. Si vous utilisez aussi le service de jeu de la plateforme, ils peuvent rejoindre l'endroit où vos autres jeux gardent les leurs.
 

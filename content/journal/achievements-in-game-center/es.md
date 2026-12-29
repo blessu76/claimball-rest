@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, logros, Game Center, Google Play Games, diario
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Dentro de la app, los logros se abren mientras juegas. Si además usas el servicio de juego de la plataforma, pueden viajar a donde tus otros juegos guardan los suyos.
 

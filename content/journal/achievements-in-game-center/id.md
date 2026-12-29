@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, pencapaian, Game Center, Google Play Games, jurnal
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Di dalam aplikasi, pencapaian adalah sesuatu yang kamu buka sambil bermain. Jika kamu juga memakai layanan gim platform, pencapaian bisa berpindah ke tempat gim lainmu menyimpannya.
 

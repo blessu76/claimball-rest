@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, thành tích, Game Center, Google Play Games, nhật ký
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Trong ứng dụng, thành tích là thứ bạn mở khi chơi. Nếu bạn cũng dùng dịch vụ trò chơi của nền tảng, chúng có thể đi tới nơi các trò chơi khác của bạn lưu thành tích.
 

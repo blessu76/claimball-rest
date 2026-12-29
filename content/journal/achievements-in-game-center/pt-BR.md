@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, conquistas, Game Center, Google Play Games, diário
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 Dentro do app, as conquistas são algo que você abre enquanto joga. Se você também usar o serviço de jogos da plataforma, elas podem viajar para onde seus outros jogos guardam as delas.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 成就, Game Center, Google Play Games, 日誌
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 在應用程式裡，成就是隨著遊玩一一解鎖的東西。如果你也使用平台的遊戲服務，它們就能前往你其他遊戲擺放成就的地方。
 

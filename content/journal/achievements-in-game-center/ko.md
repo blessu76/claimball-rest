@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 업적, Game Center, Google Play Games, 저널
 copy_review: iris 2026-12-22
+published: 2026-12-29T12:56+09:00
 ---
 앱 안에서 업적은 플레이하면서 여는 것이에요. 플랫폼의 게임 서비스도 함께 쓴다면, 다른 게임들이 업적을 두는 곳으로 업적이 함께 갈 수 있어요.
 

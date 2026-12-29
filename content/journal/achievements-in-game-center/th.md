@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ความสำเร็จ, Game Center, Google Play Games, บันทึก
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 ในแอป ความสำเร็จคือสิ่งที่คุณเปิดขณะเล่น หากคุณใช้บริการเกมของแพลตฟอร์มด้วย ความสำเร็จก็ไปอยู่ที่เดียวกับที่เกมอื่นของคุณเก็บไว้ได้
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 実績, Game Center, Google Play Games, ジャーナル
 copy_review: iris 2026-12-22
 translation_of: en
+published: 2026-12-29T12:56+09:00
 ---
 アプリの中で、実績は遊びながら解放していくものです。プラットフォームのゲームサービスも使うなら、ほかのゲームが実績を置く場所へ、実績が一緒に向かえます。
 
