@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, 恢復購買, 購買, 日誌
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball 可以免費試玩。當你決定要全部內容時，一次購買就涵蓋整個遊戲，而 App 也保留了找回這筆購買的方法。
 

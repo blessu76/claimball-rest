@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Tam Kilit Açma, satın alımları geri yükle, satın alma, günlük
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball ücretsiz denenebilir. Her şeyi istediğine karar verdiğinde tek bir satın alma tüm oyunu kapsar ve uygulama bu satın almayı yeniden bulmanın bir yolunu saklar.
 

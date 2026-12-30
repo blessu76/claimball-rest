@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, pulihkan pembelian, pembelian, jurnal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball bisa dicoba gratis. Saat kamu memutuskan ingin semuanya, satu pembelian mencakup seluruh game, dan aplikasi menyimpan cara untuk menemukan pembelian itu lagi.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, กู้คืนการซื้อ, การซื้อ, บันทึก
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball ทดลองเล่นได้ฟรี เมื่อคุณตัดสินใจว่าต้องการทุกอย่าง การซื้อครั้งเดียวจะครอบคลุมเกมทั้งหมด และแอปมีวิธีค้นหาการซื้อนั้นอีกครั้ง
 

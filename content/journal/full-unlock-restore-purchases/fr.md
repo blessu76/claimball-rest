@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, Restaurer les achats, achat, journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball se teste gratuitement. Quand tu décides de tout vouloir, un seul achat couvre tout le jeu, et l'application garde un moyen de retrouver cet achat.
 

@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, Full Unlock, Restore Purchases, purchase, journal
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball is free to try. When you decide you want everything, one purchase covers the whole game, and the app keeps a way to find that purchase again.
 

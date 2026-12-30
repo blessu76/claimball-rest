@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, Käufe wiederherstellen, Kauf, Journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball lässt sich kostenlos ausprobieren. Wenn du alles willst, deckt ein einziger Kauf das ganze Spiel ab, und die App behält einen Weg, diesen Kauf wiederzufinden.
 

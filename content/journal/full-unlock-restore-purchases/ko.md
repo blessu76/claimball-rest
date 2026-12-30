@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, Full Unlock, 구매 복원, 구매, 저널
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 클레임볼은 무료로 해 볼 수 있어요. 전부 갖고 싶어질 때 한 번 구매하면 게임 전체가 열리고, 앱은 그 구매를 다시 찾을 방법도 남겨 둬요.
 

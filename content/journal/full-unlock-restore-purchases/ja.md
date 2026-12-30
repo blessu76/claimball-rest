@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, 購入の復元, 購入, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimballは無料で試せます。すべてを遊びたくなったら、一度の購入でゲーム全体をカバーできます。アプリには、その購入を見つけ直す方法が用意されています。
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, restaurar compras, compra, diário
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 O Claimball pode ser testado de graça. Quando você decidir que quer tudo, uma única compra cobre o jogo inteiro, e o app mantém um jeito de encontrar essa compra de novo.
 

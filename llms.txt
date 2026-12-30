@@ -25,6 +25,7 @@ Claimball is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/).
 
 ## Journal posts (English)
 
+- [Full Unlock and Restore Purchases](https://claimball.ipe.rest/journal/full-unlock-restore-purchases/) — 2026-12-30 — One purchase opens everything in Claimball, there is no subscription and no ads, and a Restore Purchases button in Settings brings your unlock back.
 - [Achievements that reach Game Center and Google Play Games](https://claimball.ipe.rest/journal/achievements-in-game-center/) — 2026-12-29 — If you use Game Center or Google Play Games, Claimball sends your achievements there, and they stay under Apple's or Google's own privacy policies.
 - [Tell us what went wrong](https://claimball.ipe.rest/journal/tell-us-what-went-wrong/) — 2026-12-28 — If something goes wrong or you have a suggestion, write to us, and a few details help us understand it faster.
 - [No accounts, no ads, no tracking](https://claimball.ipe.rest/journal/no-accounts-no-ads/) — 2026-12-27 — The Claimball app has no sign-in and collects no personal information, and it carries no ads, analytics or tracking SDKs.

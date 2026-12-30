@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Full Unlock, khôi phục giao dịch mua, giao dịch mua, nhật ký
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-30T13:16+09:00
 ---
 Claimball có thể dùng thử miễn phí. Khi bạn quyết định muốn tất cả, một lần mua sẽ bao trọn cả trò chơi, và ứng dụng giữ một cách để tìm lại giao dịch đó.
 
