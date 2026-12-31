@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, フィーバー, 試合, 手ざわり, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 試合の終わりが近づくと、ゲームは少し声を張ります。フィーバーは、時間が残り少ないことを知らせる瞬間です。
 

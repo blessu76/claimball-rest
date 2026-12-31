@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Fever, pertandingan, rasa, jurnal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Menjelang akhir pertandingan, gim sedikit menaikkan suaranya. Fever adalah momen yang memberitahumu bahwa waktu hampir habis.
 

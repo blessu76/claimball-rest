@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 피버, 한 판, 손맛, 저널
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 한 판이 끝나 갈 때쯤, 게임이 목소리를 조금 높여요. 피버는 시계가 얼마 남지 않았다고 알려 주는 순간이에요.
 

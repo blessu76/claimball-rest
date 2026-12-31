@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, Fever, match, feel, journal
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Near the end of a match, the game lifts its voice a little. Fever is a moment that tells you the clock is running out.
 

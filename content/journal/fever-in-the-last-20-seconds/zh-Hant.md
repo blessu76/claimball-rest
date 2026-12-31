@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 狂熱, 比賽, 手感, 日誌
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 比賽接近尾聲時，遊戲會把聲音稍微提高。狂熱是一個提醒你時間快到了的時刻。
 

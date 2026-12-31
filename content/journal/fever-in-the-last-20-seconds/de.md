@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Fever, Match, Gefühl, Journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Gegen Ende eines Matches meldet sich das Spiel etwas lauter. Fever ist ein Moment, der dir sagt, dass die Zeit abläuft.
 

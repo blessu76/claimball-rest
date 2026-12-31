@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Fever, trận đấu, cảm giác, nhật ký
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Gần cuối trận đấu, trò chơi nâng giọng lên một chút. Fever là một khoảnh khắc báo cho bạn biết đồng hồ sắp hết.
 

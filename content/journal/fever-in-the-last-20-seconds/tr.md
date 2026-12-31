@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Fever, maç, his, günlük
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Bir maçın sonuna doğru oyun sesini biraz yükseltir. Fever, saatin işlediğini hatırlatan bir andır.
 

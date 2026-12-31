@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Fever, partida, sensação, diário
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2026-12-31T16:52+09:00
 ---
 Perto do fim de uma partida, o jogo levanta um pouco a voz. O Fever é um momento que avisa que o tempo está acabando.
 
