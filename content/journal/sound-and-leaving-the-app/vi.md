@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, âm thanh, rung, tạm dừng, nhật ký
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Một trận đấu thì ngắn, nhưng điện thoại thật thì hay bị gián đoạn. Claimball cố làm cho việc rời đi và quay lại diễn ra nhẹ nhàng, và để âm thanh nằm dưới sự kiểm soát của bạn.
 

@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 소리, 진동, 일시정지, 저널
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 한 판은 짧지만, 진짜 폰은 중간에 끼어들어요. 클레임볼은 나갔다 돌아오는 일이 부드럽고, 소리는 내 손 안에 있게 하려고 해요.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, ses, titreşim, duraklatma, günlük
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Bir maç kısadır, ama gerçek bir telefonda araya hep bir şey girer. Claimball, çıkıp dönmeyi yumuşak kılmaya ve sesi senin kontrolünde tutmaya çalışır.
 

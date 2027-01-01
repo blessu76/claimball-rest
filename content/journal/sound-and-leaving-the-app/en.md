@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, sound, vibration, pause, journal
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 A match is short, but a real phone interrupts. Claimball tries to make leaving and coming back gentle, and to keep its sound under your control.
 

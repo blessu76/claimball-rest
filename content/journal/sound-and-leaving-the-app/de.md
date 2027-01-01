@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Ton, Vibration, Pause, Journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Ein Match ist kurz, aber auf einem echten Handy kommt oft etwas dazwischen. Claimball soll das Verlassen und Zurückkommen sanft machen und dir die Kontrolle über den Ton lassen.
 

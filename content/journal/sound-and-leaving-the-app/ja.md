@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 音, 振動, 一時停止, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 対戦は短いものですが、実際のスマホでは割り込みが入ります。Claimballは離れて戻ってくる体験をやわらかくし、音はあなたが管理できるようにしたいと考えています。
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, sonido, vibración, pausa, diario
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Una partida es corta, pero en un teléfono real siempre hay interrupciones. Claimball intenta que salir y volver sea suave y que el sonido quede bajo tu control.
 

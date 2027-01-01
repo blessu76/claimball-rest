@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 聲音, 震動, 暫停, 日誌
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 一場比賽很短，但實際用手機玩時常會被打斷。Claimball 希望讓離開與回來都能平順進行，也讓聲音由你掌控。
 

@@ -25,6 +25,7 @@ Claimball is a casual player-versus-AI mobile game by ipe() (https://ipe.rest/).
 
 ## Journal posts (English)
 
+- [Sound, vibration and leaving the app mid-match](https://claimball.ipe.rest/journal/sound-and-leaving-the-app/) — 2027-01-01 — A match pauses by itself when you leave the app mid-game, sound has its own On/Off switch, and overlapping effects are now much less likely to cut each other off.
 - [Fever in the last twenty seconds](https://claimball.ipe.rest/journal/fever-in-the-last-20-seconds/) — 2026-12-31 — When a match enters its last twenty seconds, a Fever mode warms the screen, sets the tiles bouncing and plays a quick beep, and each smash paints five tiles instead of three.
 - [Full Unlock and Restore Purchases](https://claimball.ipe.rest/journal/full-unlock-restore-purchases/) — 2026-12-30 — One purchase opens everything in Claimball, there is no subscription and no ads, and a Restore Purchases button in Settings brings your unlock back.
 - [Achievements that reach Game Center and Google Play Games](https://claimball.ipe.rest/journal/achievements-in-game-center/) — 2026-12-29 — If you use Game Center or Google Play Games, Claimball sends your achievements there, and they stay under Apple's or Google's own privacy policies.

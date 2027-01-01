@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, son, vibration, pause, journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Un match est court, mais sur un vrai téléphone, on est souvent interrompu. Claimball essaie de rendre les départs et les retours doux, et de garder le son sous ton contrôle.
 

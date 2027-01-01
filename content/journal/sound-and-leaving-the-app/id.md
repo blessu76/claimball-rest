@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, suara, getaran, jeda, jurnal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-01T15:42+09:00
 ---
 Pertandingan itu singkat, tetapi ponsel sungguhan sering mengganggu. Claimball berusaha membuat saat keluar dan kembali terasa lembut, serta membiarkan suara tetap dalam kendalimu.
 
