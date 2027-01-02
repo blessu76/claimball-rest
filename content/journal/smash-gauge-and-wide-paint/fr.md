@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smash, jauge, échange, journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Un coup ordinaire peint une case là où la balle atterrit. Le smash fait exception : une fois chargé, il peint trois cases côte à côte.
 

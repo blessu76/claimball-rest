@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smash, thanh smash, pha bóng, nhật ký
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Một cú đánh thông thường tô một ô ở chỗ bóng rơi. Smash là ngoại lệ: khi đã nạp đầy, nó tô ba ô nằm cạnh nhau.
 

@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, Smash, Anzeige, Ballwechsel, Journal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Ein normaler Treffer bemalt ein Feld dort, wo der Ball landet. Der Smash ist die Ausnahme: Ist er einmal aufgeladen, bemalt er drei Felder nebeneinander.
 

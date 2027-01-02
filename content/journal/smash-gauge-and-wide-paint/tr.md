@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smaç, gösterge, rali, günlük
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Sıradan bir vuruş, topun düştüğü yere bir kare boyar. Smaç istisnadır: şarj edildiğinde üç kareyi yan yana boyar.
 

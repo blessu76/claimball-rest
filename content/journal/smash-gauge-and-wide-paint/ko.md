@@ -7,6 +7,7 @@ lang: ko
 category: devlog
 keywords: Claimball, 스매시, 게이지, 랠리, 저널
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 보통 타격은 공이 떨어진 타일 하나를 칠해요. 스매시는 예외예요. 게이지를 모아 치면 나란한 타일 3칸을 한 번에 칠해요.
 

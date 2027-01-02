@@ -7,6 +7,7 @@ lang: en
 category: devlog
 keywords: Claimball, smash, gauge, rally, journal
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 An ordinary hit paints one tile where the ball lands. The smash is the exception: once you have charged it, it paints three tiles side by side.
 

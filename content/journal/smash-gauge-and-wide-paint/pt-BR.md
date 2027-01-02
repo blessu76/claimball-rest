@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smash, medidor, rali, diário
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Uma rebatida comum pinta uma casa onde a bola cai. O smash é a exceção: depois de carregado, ele pinta três casas lado a lado.
 

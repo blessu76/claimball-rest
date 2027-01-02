@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smash, medidor, intercambio, diario
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Un golpe normal pinta una casilla donde cae la bola. El smash es la excepción: una vez cargado, pinta tres casillas juntas.
 

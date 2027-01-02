@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, スマッシュ, ゲージ, ラリー, ジャーナル
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 通常の打球は、ボールが落ちた場所の1マスを塗ります。スマッシュは例外で、一度溜まると3マスを横一列に塗ります。
 

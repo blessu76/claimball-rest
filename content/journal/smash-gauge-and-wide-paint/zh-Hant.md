@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, 扣殺, 能量條, 回合, 日誌
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 一般擊球會在球落下的地方塗一格。扣殺是例外：充能後，它會一次並排塗三格。
 

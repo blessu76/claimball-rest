@@ -8,6 +8,7 @@ category: devlog
 keywords: Claimball, smash, pengukur, reli, jurnal
 translation_of: en
 copy_review: iris 2026-12-26
+published: 2027-01-02T15:02+09:00
 ---
 Pukulan biasa mengecat satu petak di tempat bola jatuh. Smash adalah pengecualian: setelah diisi, ia mengecat tiga petak berdampingan.
 
